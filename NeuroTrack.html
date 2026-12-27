@@ -67,6 +67,53 @@ body{background:var(--bg);color:var(--ink)}.side{background:#465743;color:#e3e5d
 .pdf-mode .reader-header{border-bottom:1px solid var(--reader-border);border-radius:5px;margin-bottom:16px}.pdf-view{background:#fbf9f0;border:1px solid #dcdacb;border-radius:6px;padding:20px;scroll-margin-top:85px}.pdf-heading h2{font:500 27px/1.3 Georgia,'Times New Roman',serif;color:#3f4f35;margin:0 0 5px}.pdf-heading p{margin:0 0 14px}.pdf-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}.pdf-actions .btn{font-size:13px;border-radius:4px}.pdf-file{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:39px;background:#fcfbf5;color:#46563c;border:1px solid #d1d2c2;border-radius:4px;font-size:13px;padding:8px 12px;cursor:pointer;margin:0;overflow:hidden}.pdf-file input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}.pdf-file:focus-within{outline:2px solid #6f805e}.pdf-empty{border:1px dashed #c9cdb6;background:#f1f0e4;padding:22px;border-radius:4px;margin-top:12px;max-width:760px}.pdf-empty p{font-size:15px;line-height:1.55}.pdf-reader-layout{display:grid;grid-template-columns: minmax(195px,255px) minmax(0,1fr);gap:14px;align-items:start;margin-top:14px}.pdf-toc{background:#eeeadd;border:1px solid #d9d5c3;border-radius:5px;padding:14px 10px;position:sticky;top:88px;max-height:calc(100vh - 105px);overflow:auto;scrollbar-width:thin}.pdf-toc h3{font-size:17px;color:#424d35;margin:0 0 5px}.pdf-toc p{font-size:12px;line-height:1.4;margin:0 0 10px}.pdf-toc nav{display:grid;gap:4px}.pdf-toc-row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border:1px solid transparent;text-align:left;background:#f7f4e7;color:#4e5944;border-radius:4px;font-size:13px;padding:9px 7px 9px calc(7px + var(--level,0)*9px);line-height:1.4;overflow-wrap:anywhere;width:100%}.pdf-toc-row:hover{background:#e6e7d5}.pdf-toc-row.active{border-color:#a6af90;background:#e1e5d0;color:#3e5035}.pdf-page-num{flex-shrink:0;font:12px ui-monospace,monospace;color:#687458}.pdf-paper{min-width:0;background:#eae7db;border:1px solid #d8d6c7;border-radius:5px;overflow:hidden}.pdf-pagebar{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap;background:#f7f5eb;padding:10px;font-size:13px;border-bottom:1px solid #dcdacc}.pdf-pagebar label{display:flex;align-items:center;gap:6px;margin:0;font-size:13px}.pdf-pagebar .field{width:63px;min-height:33px;padding:4px 6px}.pdf-pagebar .btn{padding:7px 10px;font-size:13px}.pdf-canvas-wrap{padding:8px;display:flex;justify-content:center;overflow:auto;min-height:250px}.pdf-canvas-wrap canvas{display:block;max-width:100%;height:auto;background:#fff;box-shadow:0 1px 5px #42463626;scroll-margin-top:95px}.pdf-local{margin-top:16px}.pdf-local summary{cursor:pointer}
 @media(max-width:980px){.pdf-reader-layout{grid-template-columns:1fr}.pdf-toc{position:static;max-height:270px}.pdf-view{padding:13px}.pdf-paper{width:100%}.pdf-toc-row{font-size:14px}}
 
+
+/* v0.13 · MiniMed-inspired compact section navigation and readable surfaces */
+.reader-page{--reader-paper:#fffefa;--reader-soft:#edf2e8;--reader-border:#d5ddcf;--reader-ink:#26382d;color:var(--reader-ink)}
+.reader-header{background:#fffefa;border-color:#d5ddcf;border-top:4px solid #536c4d;padding:30px 34px 24px}
+.reader-header h1{color:#26382d;font-family:Georgia,'Times New Roman',serif;font-size:clamp(32px,3.2vw,45px);margin-bottom:22px}
+.reader-kicker{color:#526b50;font-size:12px;letter-spacing:.025em}
+.reader-facts{color:#465b4a;font-size:14px}
+.reader-facts span{border-color:#c8d1c3}
+.reader-facts .reader-draft{color:#795f31;background:#f6f0df;border:1px solid #e8dcc0;border-radius:20px;padding:4px 10px}
+.reader-header .btn{min-height:40px;padding:9px 15px;border-radius:7px}
+.reader-header .btn:not(.secondary){background:#526b4c;color:#fff}
+.reader-header .btn.secondary{background:#fffefa;border:1px solid #cbd5c7;color:#334a38}
+.reader-summary{background:#edf2e8;border:1px solid #d5ddcf;border-left:4px solid #819875;padding:17px 30px 19px;color:#2d3e31;line-height:1.7}
+.reader-summary-label{color:#4d684b;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.reader-summary p{font-size:15px;line-height:1.7}
+.reader-tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;background:transparent;border:0;border-radius:0;overflow:visible;margin:14px 0 20px}
+.reader-tab{display:flex;align-items:center;justify-content:flex-start;gap:10px;min-height:64px;padding:10px 12px;border:1px solid #d6dfd1;border-bottom:1px solid #d6dfd1;border-radius:9px;background:#fffefa;color:#354b39;font-size:12px;font-weight:650;line-height:1.3;text-align:left;box-shadow:0 2px 6px #24382e08;transition:background .15s,border-color .15s,transform .15s}
+.reader-tab:hover{background:#f2f5ed;border-color:#aab99f;transform:translateY(-1px)}
+.reader-tab.active{background:#e5edde;border:1px solid #91a783;border-bottom:3px solid #607c57;color:#29452e;box-shadow:0 2px 8px #24382e0d}
+.reader-nav-icon{display:grid;place-items:center;flex:0 0 34px;width:34px;height:34px;border-radius:9px;background:#edf2e8;color:#496746;font-size:18px;line-height:1}
+.reader-tab.active .reader-nav-icon{background:#d4e2cb}
+.reader-nav-label{display:block;min-width:0}
+.reader-index{background:#fffefa;border:1px solid #d5ddcf;border-radius:9px;padding:16px 0 0;box-shadow:0 2px 9px #24382e08}
+.reader-index h2{color:#304a34;font-size:15px;margin:0 15px 12px;padding-bottom:10px;border-bottom:1px solid #e1e6dc}
+.reader-index nav{padding:0 9px 12px}
+.reader-index .sectionnav{display:flex;align-items:center;gap:9px;padding:9px 10px;margin:2px 0;border:1px solid transparent;border-radius:7px;border-left:3px solid transparent;background:transparent;color:#3e5142;font-size:12px;line-height:1.4;font-weight:550}
+.reader-index .sectionnav .reader-nav-icon{width:26px;height:26px;flex-basis:26px;border-radius:7px;font-size:15px;background:#f0f3eb}
+.reader-index .sectionnav:hover{background:#f2f5ee;border-color:#e0e6da}
+.reader-index .sectionnav.active{background:#e8efe2;color:#294b31;border:1px solid #d1ddc8;border-left:3px solid #607c57;box-shadow:none;font-weight:700}
+.reader-index .sectionnav.active .reader-nav-icon{background:#d7e4cf}
+.reader-index .sectionnav .dot{margin-left:auto;flex-shrink:0}
+.reader-layout{grid-template-columns:minmax(0,1fr) 250px;gap:18px}
+.reader-article{background:#fffefa;border:1px solid #d5ddcf;border-radius:9px;padding:28px 32px 34px;color:#2c3b30;font-size:16px;line-height:1.75;box-shadow:0 2px 9px #24382e07}
+.reader-article .section-heading{border-bottom:1px solid #d7dfd2;padding-bottom:15px;margin-bottom:20px}
+.reader-article .section-heading h2{color:#2d4934;font-size:27px}
+.reader-article .clinical-block{border-bottom:1px solid #e2e7de;padding:18px 0 22px}
+.reader-article .clinical-block h3{color:#304f38;font-size:18px}
+.reader-article p,.reader-article li{color:#34443a}
+.reader-article .card{background:#fbfcf8;border:1px solid #dce4d7;border-radius:8px}
+.reader-meta{background:#f7f8f2;border-top:1px solid #e0e6da;padding:15px}
+.reader-meta h3{color:#38543a}
+.reader-meta .btn.secondary{background:#fffefa;border-color:#cfd9c9;color:#354b39}
+.reader-mobile-index{display:none}
+@media(max-width:1120px){.reader-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.reader-layout{grid-template-columns:minmax(0,1fr) 225px}}
+@media(max-width:850px){.reader-tabs{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.reader-tab{min-height:58px;padding:8px}.reader-nav-icon{width:30px;height:30px;flex-basis:30px;font-size:16px}.reader-layout{grid-template-columns:1fr}.reader-index{position:static;max-height:360px;order:-1}.reader-article{padding:21px}}
+@media(max-width:520px){.reader-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.reader-tab{min-height:56px}.reader-header{padding:22px 18px}.reader-summary{padding:15px 18px}.reader-article{padding:18px}.reader-index{max-height:300px}}
+
 </style></head>
 <body><div class="shell"><aside class="side" id="side"><div class="logo"><div class="logomark">✳</div><div><strong>NeuroTrack</strong><small>Профессиональная среда</small></div></div><div id="nav"></div><div class="bottom"><strong>Демонстрационная версия</strong>Локальная разработка · v0.12</div></aside><main class="main"><header class="topbar"><button class="mobile-toggle" id="menu" aria-label="Меню">☰</button><form class="global" id="searchForm"><span aria-hidden="true">⌕</span><input id="globalSearch" autocomplete="off" placeholder="Поиск по справочникам, шкалам, разделам…" aria-label="Единый поиск"></form><div class="profile"><div class="avatar">Н</div><span>Врач-невролог</span></div></header><div class="content" id="app"></div></main></div><dialog id="dialog"></dialog><div class="toast" id="toast" role="status"></div>
 <script>
@@ -168,7 +215,7 @@ function diseaseCard(c){
 if(activeSection==='source'){return '<div class="reader-page pdf-mode"><button class="backlink reader-back" data-section="overview">← К справочной карточке</button><header class="reader-header"><div class="reader-kicker">Клинические рекомендации · оригинал документа</div><h1>'+esc(c.name)+'</h1><div class="reader-facts">'+(c.year?'<span>Редакция '+esc(c.year)+'</span>':'')+(c.age?'<span>'+esc(c.age)+'</span>':'')+'</div></header>'+browserPdfView(c)+(isLocalService?'<details class="card pdf-local"><summary>Локальный текстовый индекс (сервис)</summary>'+sourceView(c)+'</details>':'')+'</div>'}
 const filled=!!clinicalProfiles[c.id],pdf=c.officialPdf||(c.id==='cr5'?msPDF:''),saved=db.stars.includes(c.id);
 const available=diseaseSections.filter(([id])=>!filled||c.id==='cr5'||clinicalProfiles[c.id].sections[id]||['codes','source','notes','algorithms'].includes(id));
-const navButton=([id,ico,title],kind)=>'<button class="'+kind+(activeSection===id?' active':'')+'" data-section="'+id+'" '+(activeSection===id?'aria-current="true"':'')+'><span>'+esc(title)+'</span>'+(id==='notes'&&db.guidelineNotes[c.id]?'<span class="dot"></span>':'')+'</button>';
+const navButton=([id,ico,title],kind)=>'<button class="'+kind+(activeSection===id?' active':'')+'" data-section="'+id+'" '+(activeSection===id?'aria-current="true"':'')+'><span class="reader-nav-icon" aria-hidden="true">'+esc(ico)+'</span><span class="reader-nav-label">'+esc(title)+'</span>'+(id==='notes'&&db.guidelineNotes[c.id]?'<span class="dot"></span>':'')+'</button>';
 const primary=['overview','diagnostics','treatment','medicines','algorithms','urgent'];
 const quick=primary.map(id=>available.find(s=>s[0]===id)).filter(Boolean).map(s=>navButton(s,'reader-tab')).join('');
 const index=available.map(s=>navButton(s,'sectionnav')).join('');
