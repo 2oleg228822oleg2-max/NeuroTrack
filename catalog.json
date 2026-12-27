@@ -1,0 +1,322 @@
+{
+  "schema": 1,
+  "catalog_source": "https://minzdrav.clinirec.ru/profil/nevrologiya/",
+  "catalog_date": "2026-12-27",
+  "records": [
+    {
+      "card_id": "cr4",
+      "doc_id": "716_1",
+      "title": "Болезнь Паркинсона, вторичный паркинсонизм и другие заболевания, проявляющиеся синдромом паркинсонизма",
+      "year": 2022,
+      "age": "Взрослые",
+      "expected_pages": 301,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/bolezn-parkinsona-vtorichnyy-parkinsonizm-i-drugie-zabolevaniya/"
+    },
+    {
+      "card_id": "pr02",
+      "doc_id": "704_2",
+      "title": "Болезнь Шёйермана",
+      "year": 2024,
+      "age": "Взрослые и дети",
+      "expected_pages": 30,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/bolezn-sheyermana/"
+    },
+    {
+      "card_id": "pr03",
+      "doc_id": "534_3",
+      "title": "Вторичное злокачественное новообразование головного мозга и мозговых оболочек",
+      "year": 2024,
+      "age": "Взрослые",
+      "expected_pages": 34,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/vtorichnoe-zlokachestvennoe-novoobrazovanie-golovnogo-mozga-i/"
+    },
+    {
+      "card_id": "pr04",
+      "doc_id": "809_1",
+      "title": "Вывих шейного позвонка",
+      "year": 2024,
+      "age": "Взрослые и дети",
+      "expected_pages": 110,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/vyvih-sheynogo-pozvonka/"
+    },
+    {
+      "card_id": "cr1",
+      "doc_id": "523_3",
+      "title": "Геморрагический инсульт",
+      "year": 2025,
+      "age": "Взрослые",
+      "expected_pages": 174,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/gemorragicheskiy-insult/"
+    },
+    {
+      "card_id": "cr10",
+      "doc_id": "810_1",
+      "title": "Головная боль напряжения",
+      "year": 2024,
+      "age": "Дети",
+      "expected_pages": 39,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/golovnaya-bol-napryazheniya/"
+    },
+    {
+      "card_id": "pr07",
+      "doc_id": "162_3",
+      "title": "Головная боль напряжения (ГБН)",
+      "year": 2024,
+      "age": "Взрослые",
+      "expected_pages": 66,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/golovnaya-bol-napryazheniya-gbn/"
+    },
+    {
+      "card_id": "pr08",
+      "doc_id": "826_1",
+      "title": "Дегенеративные заболевания позвоночника",
+      "year": 2024,
+      "age": "Взрослые и дети",
+      "expected_pages": 139,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/degenerativnye-zabolevaniya-pozvonochnika/"
+    },
+    {
+      "card_id": "pr09",
+      "doc_id": "727_1",
+      "title": "Дегенеративные заболевания позвоночника",
+      "year": 2022,
+      "age": "Взрослые",
+      "expected_pages": 72,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/degenerativnye-zabolevaniya-pozvonochnika-727/"
+    },
+    {
+      "card_id": "cr21",
+      "doc_id": "867_1",
+      "title": "Дистония",
+      "year": 2024,
+      "age": "Взрослые и дети",
+      "expected_pages": 74,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/distoniya/"
+    },
+    {
+      "card_id": "pr11",
+      "doc_id": "163_2",
+      "title": "Дистония",
+      "year": 2021,
+      "age": "Взрослые",
+      "expected_pages": 74,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/distoniya-163/"
+    },
+    {
+      "card_id": "pr12",
+      "doc_id": "358_3",
+      "title": "Другие воспалительные полинейропатии (Хроническая воспалительная демиелинизирующая полирадикулонейропатия)",
+      "year": 2024,
+      "age": "Дети",
+      "expected_pages": 91,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/drugie-vospalitelnye-polineyropatii-hronicheskaya-vospalitelnaya/"
+    },
+    {
+      "card_id": "cr0",
+      "doc_id": "814_1",
+      "title": "Ишемический инсульт и транзиторная ишемическая атака",
+      "year": 2024,
+      "age": "Взрослые и дети",
+      "expected_pages": 385,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/ishemicheskiy-insult-i-tranzitornaya-ishemicheskaya-ataka/"
+    },
+    {
+      "card_id": "pr14",
+      "doc_id": "171_2",
+      "title": "Ишемический инсульт и транзиторная ишемическая атака у взрослых",
+      "year": 2021,
+      "age": "Взрослые",
+      "expected_pages": 260,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/ishemicheskiy-insult-i-tranzitornaya-ishemicheskaya-ataka-u-vzroslyh/"
+    },
+    {
+      "card_id": "cr8",
+      "doc_id": "617_5",
+      "title": "Когнитивные расстройства у лиц пожилого и старческого возраста",
+      "year": 2024,
+      "age": "Взрослые",
+      "expected_pages": 330,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/kognitivnye-rasstroystva-u-lic-pozhilogo-i-starcheskogo-vozrasta/"
+    },
+    {
+      "card_id": "pr16",
+      "doc_id": "895_1",
+      "title": "Краниальные мононейропатии у взрослых",
+      "year": 2024,
+      "age": "Взрослые",
+      "expected_pages": 251,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/kranialnye-mononeyropatii-u-vzroslyh/"
+    },
+    {
+      "card_id": "cr7",
+      "doc_id": "165_2",
+      "title": "Миастения",
+      "year": 2025,
+      "age": "Взрослые и дети",
+      "expected_pages": 78,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/miasteniya/"
+    },
+    {
+      "card_id": "pr18",
+      "doc_id": "169_2",
+      "title": "Мигрень",
+      "year": 2024,
+      "age": "Дети",
+      "expected_pages": 92,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/migren/"
+    },
+    {
+      "card_id": "cr3",
+      "doc_id": "295_4",
+      "title": "Мигрень",
+      "year": 2024,
+      "age": "Взрослые",
+      "expected_pages": 92,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/migren-295/"
+    },
+    {
+      "card_id": "cr11",
+      "doc_id": "169_2",
+      "title": "Мигрень",
+      "year": 2024,
+      "age": "Дети",
+      "expected_pages": 92,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/migren-169/"
+    },
+    {
+      "card_id": "pr21",
+      "doc_id": "871_1",
+      "title": "Множественные переломы мозгового и лицевого отделов черепа",
+      "year": 2024,
+      "age": "Взрослые и дети",
+      "expected_pages": 71,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/mnozhestvennye-perelomy-mozgovogo-i-licevogo-otdelov-cherepa/"
+    },
+    {
+      "card_id": "pr22",
+      "doc_id": "988_1",
+      "title": "Мононевропатии",
+      "year": 2025,
+      "age": "Взрослые и дети",
+      "expected_pages": 153,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/mononevropatii/"
+    },
+    {
+      "card_id": "pr23",
+      "doc_id": "166_2",
+      "title": "Мононевропатии",
+      "year": 2022,
+      "age": "Взрослые",
+      "expected_pages": 155,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/mononevropatii-166/"
+    },
+    {
+      "card_id": "pr24",
+      "doc_id": "733_2",
+      "title": "Открытые раны головы",
+      "year": 2025,
+      "age": "Взрослые и дети",
+      "expected_pages": 24,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/otkrytye-rany-golovy/"
+    },
+    {
+      "card_id": "pr25",
+      "doc_id": "732_2",
+      "title": "Очаговая травма головного мозга",
+      "year": 2026,
+      "age": "Взрослые",
+      "expected_pages": 78,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/ochagovaya-travma-golovnogo-mozga/"
+    },
+    {
+      "card_id": "pr26",
+      "doc_id": "578_1",
+      "title": "Первичные опухоли центральной нервной системы",
+      "year": 2016,
+      "age": "Взрослые и дети",
+      "expected_pages": 72,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/pervichnye-opuholi-centralnoy-nervnoy-sistemy/"
+    },
+    {
+      "card_id": "pr27",
+      "doc_id": "585_2",
+      "title": "Первичные опухоли центральной нервной системы",
+      "year": 2025,
+      "age": "Взрослые",
+      "expected_pages": 99,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/pervichnye-opuholi-centralnoy-nervnoy-sistemy-585/"
+    },
+    {
+      "card_id": "pr28",
+      "doc_id": "448_4",
+      "title": "Перелом (вывих) грудного и пояснично-крестцового отдела позвоночника",
+      "year": 2024,
+      "age": "Взрослые и дети",
+      "expected_pages": 127,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/perelom-vyvih-grudnogo-i-poyasnichno-krestcovogo-otdela-pozvonochnika/"
+    },
+    {
+      "card_id": "pr29",
+      "doc_id": "593_4",
+      "title": "Проксимальная спинальная мышечная атрофия 5q",
+      "year": 2026,
+      "age": "Дети",
+      "expected_pages": 131,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/proksimalnaya-spinalnaya-myshechnaya-atrofiya-5q/"
+    },
+    {
+      "card_id": "cr5",
+      "doc_id": "739_2",
+      "title": "Рассеянный склероз",
+      "year": 2025,
+      "age": "Взрослые и дети",
+      "expected_pages": 191,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/rasseyannyy-skleroz/"
+    },
+    {
+      "card_id": "cr23",
+      "doc_id": "734_2",
+      "title": "Сотрясение головного мозга",
+      "year": 2026,
+      "age": "Взрослые",
+      "expected_pages": 33,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/sotryasenie-golovnogo-mozga/"
+    },
+    {
+      "card_id": "pr32",
+      "doc_id": "998_1",
+      "title": "Токсические и метаболические поражения нервной системы",
+      "year": 2025,
+      "age": "Взрослые",
+      "expected_pages": 180,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/toksicheskie-i-metabolicheskie-porazheniya-nervnoy-sistemy/"
+    },
+    {
+      "card_id": "cr12",
+      "doc_id": "801_1",
+      "title": "Хроническая воспалительная демиелинизирующая полирадикулонейропатия",
+      "year": 2024,
+      "age": "Взрослые",
+      "expected_pages": 73,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/hronicheskaya-vospalitelnaya-demieliniziruyuschaya/"
+    },
+    {
+      "card_id": "pr34",
+      "doc_id": "493_3",
+      "title": "Черепно-мозговая травма у детей",
+      "year": 2025,
+      "age": "Дети",
+      "expected_pages": 84,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/cherepno-mozgovaya-travma-u-detey/"
+    },
+    {
+      "card_id": "cr2",
+      "doc_id": "741_1",
+      "title": "Эпилепсия и эпилептический статус у взрослых и детей",
+      "year": 2022,
+      "age": "Взрослые и дети",
+      "expected_pages": 277,
+      "profile_url": "https://minzdrav.clinirec.ru/kr/epilepsiya-i-epilepticheskiy-status-u-vzroslyh-i-detey/"
+    }
+  ]
+}
