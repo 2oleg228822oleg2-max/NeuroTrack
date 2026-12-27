@@ -283,6 +283,10 @@ class Handler(BaseHTTPRequestHandler):
         if not self.safe_host(): return self.error("Локальная служба",403)
         path=urlparse(self.path).path
         if path in {"/","/NeuroTrack.html"}: return self.send_data((ROOT/"NeuroTrack.html").read_bytes(),"text/html; charset=utf-8")
+        if path in {"/pdf-reader.mjs","/pdfjs/pdf.min.mjs","/pdfjs/pdf.worker.min.mjs","/pdfjs/LICENSE"}:
+            file=ROOT/path.lstrip("/")
+            if not file.is_file():return self.error("Файл просмотрщика отсутствует",404)
+            return self.send_data(file.read_bytes(),"text/plain; charset=utf-8" if path.endswith("LICENSE") else "text/javascript; charset=utf-8")
         if path=="/api/status": return self.send_json(status())
         if path=="/api/search":
             args=parse_qs(urlparse(self.path).query)
