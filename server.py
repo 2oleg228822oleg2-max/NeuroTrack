@@ -212,7 +212,7 @@ class OfficialRedirect(urllib.request.HTTPRedirectHandler):
         return super().redirect_request(req,fp,code,msg,headers,newurl)
 
 def download(doc_id):
-    request = urllib.request.Request(pdf_url(doc_id), headers={"User-Agent":"NeuroTrack/0.7 document importer", "Accept":"application/pdf"})
+    request = urllib.request.Request(pdf_url(doc_id), headers={"User-Agent":"NeuroTrack/0.9 document importer", "Accept":"application/pdf"})
     opener=urllib.request.build_opener(OfficialRedirect())
     with opener.open(request,timeout=25) as resp:
         u=urlparse(resp.geturl())
@@ -269,7 +269,7 @@ def status():
     return {"schema":1,"catalog_records":len(RECORDS),"unique_documents":len(DOCS),"job":job,"documents":docs}
 
 class Handler(BaseHTTPRequestHandler):
-    server_version="NeuroTrack/0.7"
+    server_version="NeuroTrack/0.9"
     def safe_host(self):
         return self.headers.get("Host","").split(":")[0] in {"127.0.0.1","localhost"}
     def send_data(self,data,content_type,status_code=200):
