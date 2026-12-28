@@ -452,7 +452,7 @@ function bodyClick(b){const d=b.dataset;if(d.bodyLayer){bodyLayer=d.bodyLayer;bo
 document.addEventListener('click',e=>{const z=e.target.closest('[data-body-zone]');if(z)bodyToggle(z.dataset.bodyZone)});
 document.addEventListener('click',e=>{const z=e.target.closest('[data-zelder-zone]');if(z){const [zone,side]=z.dataset.zelderZone.split('_'),key='zelder'+zone+'_'+side;examDraft[key]=examDraft[key]==='Нарушена'?'':'Нарушена';examRefresh();render()}});
 document.addEventListener('keydown',e=>{const z=e.target.closest('[data-zelder-zone]');if(z&&['Enter',' '].includes(e.key)){e.preventDefault();z.click()}});
-document.addEventListener('click',e=>{const z=e.target.closest('[data-trigeminal-zone]');if(z){const k=z.dataset.trigeminalZone;examDraft[k]=examDraft[k]?'':'Гипестезия';examRefresh();render()}});
+document.addEventListener('click',e=>{const z=e.target.closest('[data-trigeminal-zone]');if(z){const k=z.dataset.trigeminalZone;examDraft[k]=examDraft[k]?'':'Гипестезия';z.classList.toggle('affected',!!examDraft[k]);examRefresh()}});
 document.addEventListener('keydown',e=>{const z=e.target.closest('[data-trigeminal-zone]');if(z&&['Enter',' '].includes(e.key)){e.preventDefault();z.click()}});
 document.addEventListener('keydown',e=>{const z=e.target.closest('[data-body-zone]');if(z&&['Enter',' '].includes(e.key)){e.preventDefault();bodyToggle(z.dataset.bodyZone)}});
 examSections.push(exS('body','♙','Карта тела','Карта тела'));
